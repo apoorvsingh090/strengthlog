@@ -18,3 +18,13 @@ captures/
 *.log
 .DS_Store
 Thumbs.db
+
+# Build outputs / signing (never commit)
+*.apk
+*.aab
+*.ap_
+*.dex
+release/
+app/release/
+*.jks
+*.keystore
